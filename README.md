@@ -1,8 +1,8 @@
 # CALIBER — escapement roguelike deckbuilder
 
 ![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/Junior-Coding-ID/caliber/rank.svg)
-![reward](https://make.fun/badge/Junior-Coding-ID/caliber/reward.svg)
+![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Junior-Coding-ID/caliber/rank.svg)
+![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Junior-Coding-ID/caliber/reward.svg)
 
 A roguelike deckbuilder played on a clock face. Your energy is **Torque
 (0–6)**, and your hand is played into three dial slots — **9, 12 and 3
